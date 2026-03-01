@@ -1,0 +1,13 @@
+steamlit
+   |
+login
+   |
+fetch the list of court available
+   |
+select the court
+   |
+select the person
+   |
+payment
+   |
+sucess >> msg
